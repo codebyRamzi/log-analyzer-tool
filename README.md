@@ -46,7 +46,7 @@ Log-Analyzer-Tool/
 ## 1. Clone the Repository
 
 ```bash
-git clone https://github.com/codebyRamzi/Log-Analyzer-Tool.git
+git clone [https://github.com/codebyRamzi/Log-Analyzer-Tool.git](https://github.com/codebyRamzi/log-analyzer-tool)
 cd Log-Analyzer-Tool
 ```
 
