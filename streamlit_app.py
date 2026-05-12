@@ -33,7 +33,7 @@ def parse_logs(file_path):
     return pd.DataFrame(logs)
 
 # Read log file
-df = parse_logs("data/sample_logs.txt")
+df = parse_logs("sample_logs.txt")
 
 # Show dataframe
 st.subheader("Parsed Logs")

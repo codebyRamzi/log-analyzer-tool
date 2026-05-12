@@ -3,7 +3,7 @@ from analyzer import count_log_levels, get_errors
 from visualizer import plot_log_levels
 
 # Read logs
-df = parse_logs("data/sample_logs.txt")
+df = parse_logs("sample_logs.txt")
 
 # Print logs
 print("\nAll Logs:\n")
