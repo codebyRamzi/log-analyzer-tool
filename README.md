@@ -132,15 +132,7 @@ Then save the file and rerun the application.
 2025-05-01 10:17:45 ERROR Database connection failed
 ```
 
----
 
-# Screenshots
-
-## Streamlit Dashboard
-
-- Displays parsed logs
-- Shows log statistics
-- Visualizes log distribution
 
 ---
 
